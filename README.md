@@ -27,14 +27,3 @@ the total inserted amount reaches ₹5.
 | dispense   | Out | 1     | High for one cycle when vend occurs |
 
 ---
-
-## How to Run (ModelSim)
-
-### Using the automated script:
-Open ModelSim Transcript and enter:
-
-```tcl
-quit -sim
-cd "D:/Verilog excercises/Vending Machine"
-do "sim/run.do"
-
