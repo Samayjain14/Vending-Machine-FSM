@@ -28,21 +28,6 @@ the total inserted amount reaches ₹5.
 
 ---
 
-## FSM State Diagram
-```mermaid
-stateDiagram-v2
-  [*] --> S0
-  S0 --> S1: coin=1
-  S0 --> S2: coin=2
-  S1 --> S2: coin=1
-  S1 --> S3: coin=2
-  S2 --> S3: coin=1
-  S2 --> S4: coin=2
-  S3 --> S4: coin=1
-  S3 --> S5: coin=2 (Dispense)
-  S4 --> S5: coin=1 or 2 (Dispense)
-  S5 --> S0: reset
-
 ## Simulation Instructions
 quit -sim
 cd "D:/Verilog excercises/Vending Machine"
