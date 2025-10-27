@@ -28,10 +28,13 @@ the total inserted amount reaches ₹5.
 
 ---
 
-## Simulation Instructions
+## How to Run (ModelSim)
+
+### Using the automated script:
+Open ModelSim Transcript and enter:
+
+```tcl
 quit -sim
-
 cd "D:/Verilog excercises/Vending Machine"
-
-do "sim/run.do"
+do "sim/run.do"
 
