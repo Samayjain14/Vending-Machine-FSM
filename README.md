@@ -30,6 +30,8 @@ the total inserted amount reaches ₹5.
 
 ## Simulation Instructions
 quit -sim
+
 cd "D:/Verilog excercises/Vending Machine"
+
 do "sim/run.do"
 
